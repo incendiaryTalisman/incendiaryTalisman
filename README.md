@@ -1,2 +1,7 @@
-i like ponies and bunnies and puppies
-![](https://64.media.tumblr.com/62ffc7816a4250888b677e2ee5396ad9/69ea6641a821874c-6e/s75x75_c1/08ca4122433a57e11c68e9b1d7078b4b22a5ad8c.pnj) 
+### Hi I'm Kaden ^0^ epic butch lesbian who likes homestuck and minecraft
+
+ <p align="center">
+  <img src="https://i.pinimg.com/736x/ee/67/4f/ee674ff9d3b8d6fa64ee8bef905074ab.jpg" />
+</p>
+
+i prefer not to interact with those under 15 or 16. the only time i'm ever NOT on 18+ is for the ss mcyt corner so this shouldn't be a problem! 
